@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hola, sóc l' Adrià López
 
-<!--
-**Adrilopeezzz5/Adrilopeezzz5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiant d'informàtica a l'Institut Rafael Campalans  
+💻 Apassionat/da per la programació i la tecnologia  
+🚀 Actualment aprenent desenvolupament web i programació
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Tecnologies que estic aprenent
+
+- HTML, CSS, JavaScript  
+- Python  
+- Git i GitHub  
+
+---
+
+## 🔗 Connecta amb mi
+
+💼 LinkedIn: https://www.linkedin.com/in/EL_TEU_PERFIL/
+
+---
+
+## ✨ Sobre mi
+
+Sóc un/a estudiant amb moltes ganes d'aprendre i millorar cada dia.  
+M'interessa especialment el desenvolupament de software i crear projectes útils.  
+
+Aquest perfil mostra el meu progrés i els projectes que vaig desenvolupant durant la meva formació.
